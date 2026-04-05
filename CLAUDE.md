@@ -1,8 +1,8 @@
-# FullStory — Product Documentation
+# Mixboard — Product Documentation
 
 ## 📋 Product Overview
 
-FullStory is a **digital experience intelligence (DXI) platform** that captures and analyzes user interactions across web applications. It enables product, engineering, and UX teams to understand user behavior through session replay, analytics dashboards, error detection, and behavioral insights.
+Mixboard is a **digital experience intelligence (DXI) platform** that captures and analyzes user interactions across web applications. It enables product, engineering, and UX teams to understand user behavior through session replay, analytics dashboards, error detection, and behavioral insights.
 
 > **MVP Scope:** Web-only metrics tracking. No mobile SDKs. No AI/ML features.
 
@@ -401,7 +401,7 @@ Data warehouses (BigQuery, Snowflake, Redshift, Databricks), cloud storage (S3, 
 This section maps the project structure, organized by service boundary.
 
 ```
-fullstory/
+Mixboard/
 │
 ├── docs/                                        # Documentation & specs
 │   ├── claude-md/                               # This document
@@ -865,7 +865,7 @@ fullstory/
 │       │   └── transport/
 │       │       └── event_sender.js              # Compressed HTTPS event stream to ingestion
 │       └── dist/
-│           └── fullstory.min.js                 # CDN-distributed capture snippet
+│           └── Mixboard.min.js                 # CDN-distributed capture snippet
 │
 ├── infrastructure/                              # GCP Infrastructure-as-Code
 │   ├── terraform/
@@ -937,3 +937,5 @@ fullstory/
 ---
 
 *End of document.*
+
+
